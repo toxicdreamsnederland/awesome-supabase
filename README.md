@@ -62,6 +62,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [Supabase automated self host](https://github.com/singh-inder/supabase-automated-self-host) - Self-host Supabase with Caddy and Authelia. Just run ONE script.
 - [Edge Worker](https://pgflow.dev) - Open-source serverless task queue worker that runs on Supabase Edge Functions (Background Tasks) and Supabase Queues. It simplifies consuming the queues and adds useful features like concurrency control, retries, and observability.
 - [Reylo](https://github.com/reylosql/reylo) - Import .sql files into TypeScript with types inferred from the Supabase database, and run them through postgres.js or pg.
+- [Supabase Atomic AI Credits](https://github.com/toxicdreamsnederland/supabase-atomic-ai-credits) - Zero-race-condition PostgreSQL & Supabase RLS atomic AI credit-ledger schema and concurrency kit.
 
 ## Integration Guides
 
